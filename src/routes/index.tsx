@@ -19,10 +19,10 @@ export const Route = createFileRoute("/")({
   component: Index,
   head: () => ({
     meta: [
-      { title: "Miracle Travel — Premium Tours & Car Rental in Georgia" },
-      { name: "description", content: "Miracle Travel offers premium tour packages and car rental services throughout Georgia. Experience comfort, local expertise, and unforgettable journeys." },
-      { property: "og:title", content: "Miracle Travel — Tours & Car Rental in Georgia" },
-      { property: "og:description", content: "Explore Georgia with Miracle Travel - your premier choice for travel tours and car rental services." },
+      { title: "Lopomopo Telavi Kakheti Tours — Premium Travel Experience in Georgia" },
+      { name: "description", content: "Lopomopo Telavi Kakheti Tours - Experience premium tours and car rental services throughout Georgia. Discover Kakheti wine region, Tbilisi, and beyond." },
+      { property: "og:title", content: "Lopomopo Telavi Kakheti Tours — Georgia Travel & Car Rental" },
+      { property: "og:description", content: "Explore Georgia with Lopomopo Telavi Kakheti Tours - your premier choice for unforgettable travel experiences and car rental services." },
     ],
   }),
 });

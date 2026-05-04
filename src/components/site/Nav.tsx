@@ -10,7 +10,7 @@ const links = [
   { label: "Contact", href: "#contact" },
 ];
 
-const siteName = "Miracle Travel";
+const siteName = "Lopomopo Telavi";
 
 export function Nav() {
   const [scrolled, setScrolled] = useState(false);

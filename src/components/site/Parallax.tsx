@@ -1,6 +1,6 @@
 import georgiaVideo from "@/assets/parallax-video.mp4";
 
-const siteName = "Miracle Travel";
+const siteName = "Lopomopo Telavi Kakheti Tours";
 
 export function Parallax() {
   return (
