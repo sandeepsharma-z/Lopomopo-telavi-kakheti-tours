@@ -158,12 +158,12 @@ export function Nav() {
                 <div className="absolute -bottom-20 right-0 h-56 w-56 rounded-full bg-white/10" />
                 <div className="relative flex h-full min-h-[500px] flex-col justify-between">
                   <div>
-                    <div className="eyebrow text-white/80">Miracle Travel</div>
+                    <div className="eyebrow text-white/80">Lopomopo Telavi</div>
                     <h2 className="mt-5 font-display text-5xl leading-tight">
-                      Book Your Perfect Journey
+                      Explore Kakheti Like Never Before
                     </h2>
                     <p className="mt-5 text-sm leading-7 text-white/80">
-                      Experience Georgia with premium tours and car rental services. Tell us your travel dates and preferences, and we'll create an unforgettable adventure for you.
+                      Premium tours through vineyards, monasteries, and mountains. Comfortable vehicles. Local expertise. Your journey, your way. Let's create memories in Georgia.
                     </p>
                   </div>
                   <div className="space-y-4 text-sm text-white/85">
@@ -175,10 +175,10 @@ export function Nav() {
 
               <form onSubmit={submitBooking} className="max-h-[88vh] overflow-y-auto p-6 md:max-h-none md:overflow-visible md:p-7">
                 <div className="pr-10 md:pr-0">
-                  <div className="eyebrow text-gold">Miracle Travel Booking</div>
-                  <h3 className="mt-3 font-display text-3xl leading-tight text-foreground">Plan Your Georgia Adventure</h3>
+                  <div className="eyebrow text-gold">Your Journey Starts Here</div>
+                  <h3 className="mt-3 font-display text-3xl leading-tight text-foreground">Tell Us About Your Adventure</h3>
                   <p className="mt-3 text-sm leading-6 text-foreground/65">
-                    Fill in your travel details below. Submit and we'll contact you on WhatsApp with personalized tour and rental options.
+                    Share your travel plans and preferences. We'll craft a personalized itinerary and connect with you on WhatsApp within 24 hours.
                   </p>
                 </div>
 
