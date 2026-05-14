@@ -25,10 +25,10 @@ const tours = [
   {
     img: road,
     eyebrow: "City Tours",
-    title: "Telavi & Back",
-    desc: "Explore the charming city of Telavi, capital of Kakheti. Visit historic sites, local markets, and experience authentic Georgian hospitality. A perfect day trip from anywhere in the region.",
+    title: "Kakheti Tour from Telavi",
+    desc: "Start in Telavi and travel through Kakheti's historic sites, local markets, scenic roads, and warm Georgian hospitality before returning to Telavi the same day.",
     price: "₾150",
-    priceInfo: "Telavi & back/day",
+    priceInfo: "per day from Telavi and back",
   },
 ];
 
